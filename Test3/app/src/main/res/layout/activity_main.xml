@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <!-- ImageView to display the image -->
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="match_parent"
+        android:layout_height="300dp"
+        android:layout_centerHorizontal="true"
+        android:scaleType="centerCrop"
+        android:background="@android:color/darker_gray"
+        android:contentDescription="Image Preview" />
+
+    <!-- TextView to display the 4-digit key -->
+    <TextView
+        android:id="@+id/keyTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/imageView"
+        android:layout_marginTop="16dp"
+        android:layout_centerHorizontal="true"
+        android:text="Key: "
+        android:textSize="18sp" />
+
+    <!-- Button to scramble the image -->
+    <Button
+        android:id="@+id/scrambleButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Scramble"
+        android:layout_below="@id/keyTextView"
+        android:layout_marginTop="16dp"
+        android:layout_centerHorizontal="true" />
+
+    <!-- Button to unscramble the image -->
+    <Button
+        android:id="@+id/unscrambleButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Unscramble"
+        android:layout_below="@id/scrambleButton"
+        android:layout_marginTop="16dp"
+        android:layout_centerHorizontal="true" />
+
+    <!-- EditText to enter the 4-digit security code -->
+    <EditText
+        android:id="@+id/securityCodeInput"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/unscrambleButton"
+        android:layout_marginTop="16dp"
+        android:layout_centerHorizontal="true"
+        android:hint="Enter 4-digit code"
+        android:inputType="number"
+        android:maxLength="4" />
+
+    <!-- Button to download/share the image -->
+    <Button
+        android:id="@+id/downloadButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Download/Share"
+        android:layout_below="@id/securityCodeInput"
+        android:layout_marginTop="16dp"
+        android:layout_centerHorizontal="true" />
+
+</RelativeLayout>
